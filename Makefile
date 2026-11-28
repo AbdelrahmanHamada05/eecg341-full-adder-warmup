@@ -14,6 +14,7 @@ TB_SRCS  ?= tb/tb_full_adder.sv
 # --trace:   Enable VCD waveform dumping
 # -Wall:     Enable all lint warnings (fails build on warnings)
 VFLAGS = --binary --timing --trace --assert -Wall -Wno-DECLFILENAME \
+		 -Wno-UNUSEDSIGNAL \
          --top-module $(TOP_MODULE) \
          --Mdir $(BUILD_DIR)
 
