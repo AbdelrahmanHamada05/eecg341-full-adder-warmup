@@ -66,7 +66,7 @@ Using **WSL (Ubuntu 24.04)** or **Native Linux** provides the smoothest experien
 4. **Clone the repository:**
    ```bash
    git clone <REPO_URL>
-   cd full-adder-warmup
+   cd eecg341-full-adder-warmup
    ```
 
 ---
