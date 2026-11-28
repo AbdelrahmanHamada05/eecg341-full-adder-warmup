@@ -95,7 +95,7 @@ If you prefer not to install WSL, use **MSYS2 (UCRT64)**. Run all commands insid
 4. **Clone the repository:**
    ```bash
    git clone <REPO_URL>
-   cd full-adder-warmup
+   cd eecg341-full-adder-warmup
    ```
 
 ---
@@ -117,7 +117,7 @@ If you prefer not to install WSL, use **MSYS2 (UCRT64)**. Run all commands insid
 3. **Clone the repository:**
    ```bash
    git clone <REPO_URL>
-   cd full-adder-warmup
+   cd eecg341-full-adder-warmup
    ```
 
 ---
