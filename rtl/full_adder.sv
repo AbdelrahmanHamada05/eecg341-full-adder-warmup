@@ -9,7 +9,6 @@ module full_adder (
 );
 
     // TODO: Implement the 1-bit full adder logic
-    assign sum  = 1'b0;
-    assign cout = 1'b0;
+    assign {cout, sum}  = a + b + cin;
 
 endmodule
